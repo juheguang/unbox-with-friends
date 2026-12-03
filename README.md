@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://unboxwithfriends.com/">
-  <img src="icon.png" alt="Unbox With Friends Icon" width="96" height="96" />
+  <img src="assets/icon.png" alt="Unbox With Friends Icon" width="96" height="96" />
 </a>
 
 # Unbox With Friends
@@ -29,8 +29,6 @@
   </a>
 </p>
 
-### 👉 Visit the live site: **[https://unboxwithfriends.com](https://unboxwithfriends.com/)**
-
 </div>
 
 ---
@@ -53,7 +51,7 @@
   <tr>
     <td align="center" width="25%">
       <a href="https://unboxwithfriends.com/">
-        <img src="step1-home.jpg" alt="Step 1 — Daily blind box conveyor belt" width="100%" />
+        <img src="assets/step1-home.jpg" alt="Step 1 — Daily blind box conveyor belt" width="100%" />
       </a>
       <br />
       <strong>1. Daily Pull &amp; Shelf</strong><br />
@@ -61,7 +59,7 @@
     </td>
     <td align="center" width="25%">
       <a href="https://unboxwithfriends.com/demo">
-        <img src="step2-shelf.jpg" alt="Step 2 — 24-slot walnut gift shelf" width="100%" />
+        <img src="assets/step2-shelf.jpg" alt="Step 2 — 24-slot walnut gift shelf" width="100%" />
       </a>
       <br />
       <strong>2. Share One Link</strong><br />
@@ -69,7 +67,7 @@
     </td>
     <td align="center" width="25%">
       <a href="https://unboxwithfriends.com/note-ideas">
-        <img src="step3-compose.jpg" alt="Step 3 — Friends pack secret postcards" width="100%" />
+        <img src="assets/step3-compose.jpg" alt="Step 3 — Friends pack secret postcards" width="100%" />
       </a>
       <br />
       <strong>3. Friends Pack Gifts</strong><br />
@@ -77,7 +75,7 @@
     </td>
     <td align="center" width="25%">
       <a href="https://unboxwithfriends.com/demo">
-        <img src="step4-spread.jpg" alt="Step 4 — Unbox front art and cotton postcard letter" width="100%" />
+        <img src="assets/step4-spread.jpg" alt="Step 4 — Unbox front art and cotton postcard letter" width="100%" />
       </a>
       <br />
       <strong>4. Unbox &amp; Keep</strong><br />
@@ -94,7 +92,7 @@ Let friends secretly fill all 24 numbered brass doors with heartfelt notes and c
 
 <div align="center">
   <a href="https://unboxwithfriends.com/friends-advent-calendar">
-    <img src="advent-calendar.png" alt="Friends Advent Calendar — 24-door walnut cabinet" width="100%" />
+    <img src="assets/advent-calendar.png" alt="Friends Advent Calendar — 24-door walnut cabinet" width="100%" />
   </a>
 </div>
 
@@ -108,7 +106,7 @@ Let friends secretly fill all 24 numbered brass doors with heartfelt notes and c
 
 <div align="center">
   <a href="https://unboxwithfriends.com/">
-    <img src="spotlights.png" alt="Friends Advent Calendar, Group Birthday Walnut Cabinet, and 24+ Postcard Note Ideas" width="100%" />
+    <img src="assets/spotlights.png" alt="Friends Advent Calendar, Group Birthday Walnut Cabinet, and 24+ Postcard Note Ideas" width="100%" />
   </a>
 </div>
 
@@ -120,7 +118,7 @@ Every postcard in *Series 01: Sunlit Atelier* is a 100% digital collectible prin
 
 <div align="center">
   <a href="https://unboxwithfriends.com/art-postcards">
-    <img src="art-postcards-catalogue.png" alt="112 Art Postcards in Series 01: Sunlit Atelier" width="100%" />
+    <img src="assets/art-postcards-catalogue.png" alt="112 Art Postcards in Series 01: Sunlit Atelier" width="100%" />
   </a>
 </div>
 
